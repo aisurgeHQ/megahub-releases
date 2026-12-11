@@ -1,0 +1,7 @@
+{
+ "schema": 1,
+ "revision": 0,
+ "bench_version": 1,
+ "_note": "Measured tool_use results of megahub/llm/bench.py (tools/llm_bench.py --record). score is 0..1; label good >= 0.80, ok >= 0.55, else poor. catalog.py uses the newest result for a model on an engine instead of the first guess. Empty until the benchmark has been run against real models (it needs a graphics card).",
+ "results": []
+}
